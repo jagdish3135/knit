@@ -53,6 +53,10 @@ For each task: put on the right hat (Designer, Builder), build the thinnest work
 the Tester checklist says they earn their keep, run them, tick the task in `plan.md`, commit, and post one short
 progress line to the user. Keep context small: read only the files a task touches; don't re-read what you just wrote.
 
+**Code graph:** after the first commit (or at intake when extending a project without `graphify-out/`), if `graphify`
+is installed run `graphify extract . --code-only`, `graphify claude install` and `graphify hook install`, and add
+`graphify-out/` to `.gitignore`. It's local and free; the git hook keeps it fresh. Then `graphify query` before grepping.
+
 ## 4. Check: one pass, no extra agents
 
 1. Run the full test suite, lint and build. Fix failures (Debugger hat: find the root cause first).
